@@ -1,0 +1,6 @@
+export const VAULT_SEED = "VAULT_SEED_1";
+export const VAULT_CONFIG_SEED = "VAULT_CONFIG_SEED_1";
+export const STAKER_INFO_SEED = "STAKER_INFO_SEED_1";
+export const AUTHORITY_SEED = "AUTHORITY_SEED_1";
+export const PAUSE_SEED = "PAUSE_SEED_1"; 
+export const VAULT_SOL_SEED = "VAULT_SOL_SEED_1";
